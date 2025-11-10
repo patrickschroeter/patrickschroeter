@@ -1,20 +1,19 @@
-### Hi there 👋 I'm Patrick
+# Patrick Schroeter
 
+**TypeScript & Angular Engineer • Building modern web experiences**
+
+I’m Patrick, a web engineer from Germany focused on TypeScript, Angular, and the modern web platform. I enjoy crafting clean, accessible interfaces and reliable frontend architectures.
+
+## What I work with
 - TypeScript
 - Angular
-- and other nerd stuff...
+- Web fundamentals (HTML, CSS, JS)
 
-<!--
-**patrickschroeter/patrickschroeter** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Beyond the editor
+- Photography
+- Gaming
+- Travel
 
-Here are some ideas to get you started:
+—
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+If you’d like to collaborate or chat about frontend engineering, feel free to reach out.
